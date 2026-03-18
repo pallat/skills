@@ -1,0 +1,1 @@
+/skill activate senior_go_engineer
